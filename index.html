@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Petal &amp; Pearl Crafts | Handmade Pipe Cleaner Flower Gifts (Concept Demo)</title>
+<meta name="description" content="Handmade pipe cleaner bouquets, cards and flower pots for weddings, birthdays and festivals. Flowers that never wilt.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo">Concept demo prepared for Petal &amp; Pearl Crafts. Not a live store.</div>
+<header class="nav">
+  <a class="brand" href="#top"><span class="script">Petal</span> &amp; Pearl</a>
+  <nav><a href="#story">How it's made</a><a href="#shop">Collection</a><a href="#build">Design yours</a><button class="basket" id="openBasket">My order <span id="count">0</span></button></nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="petals" id="petals" aria-hidden="true"></div>
+  <div class="hero-text">
+    <p class="script big">handmade with love</p>
+    <h1>Flowers that<br>never <em>wilt.</em></h1>
+    <p class="lead">Bouquets, cards and flower pots twisted by hand from soft pipe cleaner, finished with pearls and ribbon.</p>
+    <div class="cta"><a class="btn rose" href="#shop">Explore the collection</a><a class="btn ghost" href="#build">Design your bouquet</a></div>
+  </div>
+  <div class="stage"><canvas id="c1" aria-label="A 3D pipe cleaner flower bouquet. Drag to turn it."></canvas><p class="tip">Drag to turn it</p></div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div><span>Handmade</span><span>Pipe cleaner flowers</span><span>Pearl details</span><span>Custom colours</span><span>Bulk orders</span><span>Weddings and festivals</span><span>Handmade</span><span>Pipe cleaner flowers</span><span>Pearl details</span><span>Custom colours</span><span>Bulk orders</span><span>Weddings and festivals</span></div></div>
+
+<section class="story" id="story">
+  <div class="stick">
+    <div class="cc">
+      <div class="cap" data-a="0" data-b=".27"><h2>Twisted by hand.</h2><p>Every stem and petal is shaped from soft pipe cleaner, one flower at a time.</p></div>
+      <div class="cap" data-a=".27" data-b=".5"><h2>A pearl at the heart.</h2><p>Each bloom gets a small pearl, so it catches the light like a real dewdrop.</p></div>
+      <div class="cap" data-a=".5" data-b=".75"><h2>Wrapped in tulle.</h2><p>Soft, pearl-edged tulle frames the bouquet and holds it together.</p></div>
+      <div class="cap" data-a=".75" data-b="1.1"><h2>Tied with love.</h2><p>A satin bow and a small tag, and it is ready to give.</p><a class="btn rose" href="#shop">Choose yours</a></div>
+    </div>
+    <div class="stage"><canvas id="c2" aria-hidden="true"></canvas></div>
+    <div class="prog"><b id="pn">01</b> / 04<i><u id="pb"></u></i></div>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <h2>The collection</h2>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="build" id="build">
+  <div class="stage"><canvas id="c3" aria-label="Design your own bouquet in 3D"></canvas><p class="tip">Drag to turn it</p></div>
+  <div class="panel">
+    <h2>Design your bouquet</h2>
+    <p class="sub">Choose the flower colour, ribbon and size. We make it and confirm the price on WhatsApp.</p>
+    <p class="lab">Flower colour</p><div class="sw" id="swF"></div>
+    <p class="lab">Ribbon colour</p><div class="sw" id="swR"></div>
+    <label class="lab">Flowers in the bouquet <output id="nOut">7</output><input type="range" id="nF" min="3" max="10" value="7"></label>
+    <a class="btn rose" id="sendDesign" href="#" target="_blank" rel="noopener">Send this design on WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <div><h3>Make your celebrations even more special</h3><p>Message us your idea, the colours and how many you need.</p><a class="btn rose" id="footWa" href="#" target="_blank" rel="noopener">Order on WhatsApp</a></div>
+  <div class="ct"><a href="tel:+917416707903">74167 07903</a><a href="https://www.instagram.com/petal_and_pearl_crafts" target="_blank" rel="noopener">@petal_and_pearl_crafts</a></div>
+  <small class="copy">Concept demo. Product photos are cropped from the brand's own posters and should be replaced with real photography. Prices come from those posters and may change.</small>
+</footer>
+
+<aside class="drawer" id="drawer" hidden aria-label="My order">
+  <div class="dh"><h3>My order</h3><button id="closeBasket" aria-label="Close">&times;</button></div>
+  <ul id="items"></ul><p id="empty">Nothing here yet. Add something from the collection.</p>
+  <div class="est" id="est"></div>
+  <label>Your name<input id="nm" autocomplete="name"></label>
+  <label>Needed by<input id="dt" type="date"></label>
+  <label>Message or colour wishes<textarea id="nt" rows="2"></textarea></label>
+  <a class="btn rose" id="send" href="#" target="_blank" rel="noopener">Send order on WhatsApp</a>
+</aside>
+<div class="scrim" id="scrim" hidden></div>
+<script src="assets/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
